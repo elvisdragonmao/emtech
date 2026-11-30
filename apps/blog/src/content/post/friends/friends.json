@@ -87,6 +87,12 @@
 			"title": "毛毛",
 			"friends": [
 				{
+					"name": "七猫的星系观测台",
+					"url": "https://sevencat77.com",
+					"image": "sevencat77.webp",
+					"description": "世界上每个美好瞬间都值得记录。"
+				},
+				{
 					"name": "毛窝",
 					"url": "https://maowo.space/",
 					"image": "https://gravatar.com/avatar/f7598bd8d4aba38d7219341f81a162fc842376b3b556b1995cbb97271d9e2915?&size=128",
