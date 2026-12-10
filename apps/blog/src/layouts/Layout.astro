@@ -114,6 +114,15 @@ const jsonLd = structuredData ? (Array.isArray(structuredData) ? structuredData 
 			<script is:inline type="application/ld+json" set:html={safeJsonLd(withSchemaContext(item))}></script>
 		))}
 		<title>{fullTitle}</title>
+		<script
+			is:inline
+			defer
+			src="https://umami.emtech.cc/script.js"
+			data-website-id="4c9fe514-c43d-42fc-8f74-eac2c9342f4e"
+			data-domains="emtech.cc"
+			data-exclude-search="true"
+			data-exclude-hash="true"
+		></script>
 		<ClientRouter />
 	</head>
 	<body>
